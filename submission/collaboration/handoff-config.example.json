@@ -1,0 +1,8 @@
+{
+  "schema": "lab-scholar-collab-handoff-config/v1",
+  "notice": "Placeholders only. Fill with your own lab values in the plugin; never commit real keys.",
+  "supabaseUrl": "https://<your-project>.supabase.co",
+  "supabaseAnonKey": "<publishable-or-anon-key>",
+  "labSpaceId": "<lab-space-id>",
+  "memberHint": "Each member keeps their own nickname/research focus; they are not transferred by this JSON."
+}

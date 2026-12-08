@@ -7,6 +7,23 @@
 - **双模式**：真实 `cloud` 与离线 `sandbox`。首次插件配置默认 sandbox，无需账号，不会悄悄改成云端，更不会把云端失败伪装成本地成功。云端只读取 `data/personal/` 真实库与当前 `lab_space_id` 的 Supabase 记录，绝不读取或回退到 `data/sandbox-personal/` 的脱敏样例。
 - **自动增量轮询**：云端模式按「同步频率」常驻；个人空间顶部显示自动同步状态、上次自动同步时间与下次计划时间。新邮件入库后自动进入元数据补全和 DSH Agent 分析队列。
 
+## 参赛提交信息
+
+| 项目 | 内容 |
+| --- | --- |
+| **作品名称** | 课题组文献协作工作台 · dsh-lab-scholar-collab |
+| **Attempt ID** | `141899` |
+| **参评版本** | tag [`attempt-141899`](../../releases/tag/attempt-141899)（对应本次提交的 commit） |
+| **Skill 文件（运行所需）** | 本仓库即完整 Skill：源码 `src/`、预构建产物 `lib/`、客户端模板 `templates/`、插件清单 `cordis.patch.yml`、Supabase schema `supabase/`；免编译安装包为 Release [`v0.1.1`](../../releases/tag/v0.1.1) 的 `dsh-lab-scholar-collab-0.1.1.tgz` |
+| **实测材料** | [`submission/`](submission/)：全量测试日志（79/79 通过）、沙盒个人库与团队状态样例、脱敏协作包导出、基线保全快照、协作交接材料 |
+
+安装（免编译）：
+
+```bash
+tar -xzf dsh-lab-scholar-collab-0.1.1.tgz -C ~/.dsh/profiles/desktop/node_modules/
+# 在 DSH「插件」页启用「课题组文献协作」，默认进入沙盒模式
+```
+
 > 📖 **第一次接触本插件？先读 [阅读与验收指南](docs/READING-GUIDE.md)**：它按"任务回顾 → 阅读顺序 → 核心链路 → 验收命令"组织，比本 README 更适合评审与继续开发。
 
 > **不修改旧插件。** 新插件不覆盖、迁移或写回 `dsh-email/`、`labradar/` 的任何文件、构建产物、数据库或团队数据。个人空间仅通过 `dsh-email` 已公开的设置解析器和 `EmailService` 复用 DSH「邮箱授权」，不直接接触或迁移旧令牌文件；labradar 仍无运行时依赖。详见 [复用与来源说明](docs/SOURCES.md)。
