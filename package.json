@@ -1,0 +1,96 @@
+{
+  "name": "dsh-lab-scholar-collab",
+  "version": "0.1.1",
+  "description": "独立的课题组文献协作工作台：个人 Gmail/Scholar 追踪与 Supabase 团队星图、快闪认领和批注。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./supabase/schema.sql": "./supabase/schema.sql",
+    "./config/cloud_config.example.json": "./config/cloud_config.example.json",
+    "./icon": "./assets/icon.svg"
+  },
+  "files": [
+    "lib",
+    "src",
+    "templates",
+    "supabase",
+    "config/cloud_config.example.json",
+    "samples",
+    "scripts",
+    "test",
+    "locale",
+    "assets/icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "docs",
+    ".gitignore",
+    "tsconfig.json",
+    "pnpm-lock.yaml"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-client.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-transform-types --test --test-concurrency=1 \"test/*.test.mjs\"",
+    "test:sandbox": "tsc -p tsconfig.json && node scripts/build-client.mjs && node --experimental-transform-types --test --test-concurrency=1 \"test/*.test.mjs\" && node scripts/smoke-sandbox.mjs",
+    "test:layout": "node --test test/client-contract.test.mjs"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "esbuild": "0.25.12",
+    "typescript": "^5.7.3"
+  },
+  "icon": "./assets/icon.svg",
+  "license": "MIT",
+  "peerDependencies": {
+    "dsh-email": "*"
+  },
+  "peerDependenciesMeta": {
+    "dsh-email": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-name>/dsh-lab-scholar-collab.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "google-scholar",
+    "lab",
+    "collaboration",
+    "supabase"
+  ],
+  "author": "dsh-lab-scholar-collab contributors"
+}

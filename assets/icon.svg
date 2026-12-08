@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <title>Connected literature</title>
+  <g stroke="#1E293B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.7 15.3 15.5 9.5M10.7 20.7l4.8 5.8M22.6 9.5l4.8 5.8M22.6 26.5l4.8-5.8" stroke="#4F46E5"/>
+    <rect x="5" y="13" width="7" height="10" rx="2" fill="#EFF6FF" stroke="#2563EB"/>
+    <rect x="26" y="13" width="7" height="10" rx="2" fill="#EEF2FF" stroke="#4F46E5"/>
+    <circle cx="18.9" cy="7" r="3.5" fill="#ECFDF5" stroke="#10B981"/>
+    <circle cx="18.9" cy="29" r="3.5" fill="#F8FAFC"/>
+    <path d="M8 17h1M8 19h1" stroke="#2563EB"/>
+    <path d="M29 17h1M29 19h1" stroke="#4F46E5"/>
+  </g>
+</svg>

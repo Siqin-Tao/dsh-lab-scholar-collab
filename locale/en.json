@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lab literature collaboration",
+    "description": "Analyze your own Gmail Scholar alerts in an isolated personal space, then share structured papers in Supabase or an offline sandbox with Agent topic clusters, flash-talk ownership and review annotations. Sandbox mode needs no accounts. Real mail reuses accounts already authorized in DSH Settings → Email authorization, with no local OAuth Client ID; private mail and credentials never enter the shared team payload."
+  }
+}

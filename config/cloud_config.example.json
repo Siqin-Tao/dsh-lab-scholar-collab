@@ -1,0 +1,9 @@
+{
+  "labSpaceId": "rce-lab-2026",
+  "supabaseUrl": "https://your-project.supabase.co",
+  "supabaseAnonKey": "",
+  "member": {
+    "displayName": "我的昵称",
+    "researchFocus": "研究方向标签"
+  }
+}

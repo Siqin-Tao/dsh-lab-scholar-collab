@@ -1,0 +1,34 @@
+{
+  "schema": "dsh-lab-scholar-collab.personal-analysis-cluster-verification.v1",
+  "checkedAt": "2026-12-04T03:08:44.694Z",
+  "realAgentVerified": true,
+  "personalAnalysis": {
+    "paperId": "personal:memberA:6b8dd9e5-6d7e-4272-9016-ec95b0eb8000",
+    "title": "Irreversibility in Protein Folding: For the Many, Not the Few",
+    "analysisSessionId": "lab-collab-agent-personal-f086a135-0a33-4b38-8ce8-eb175bba535b",
+    "evidenceScope": "abstract",
+    "score": 56,
+    "analysisCompletedViaEvidenceValidation": true,
+    "boundary": "Only title/metadata/abstract were used. The stored limitation explicitly states no full text was obtained; experiment ideas are marked as suggestions, not source conclusions.",
+    "markdownExport": "data/personal/memberA/exports/600e110043565938ae5d9127.md"
+  },
+  "personalClusters": {
+    "analysisMethod": "DSH Agent",
+    "generatedAt": "2026-12-04T03:08:44.694Z",
+    "scope": "Current member's non-dismissed personal papers only; team space untouched.",
+    "supabaseWritten": false,
+    "totalAssignments": 9,
+    "clusters": [
+      { "key": "cancer-epigenetics-therapy", "title": "肿瘤表观调控与治疗策略", "paperCount": 2 },
+      { "key": "genetic-information-fidelity", "title": "遗传信息传递的精确性调控", "paperCount": 3 },
+      { "key": "protein-folding-quality-control", "title": "蛋白质折叠与细胞质量控制", "paperCount": 2 },
+      { "key": "proximity-labeling-spatial-omics", "title": "临近标记与亚细胞空间组学", "paperCount": 2 }
+    ]
+  },
+  "offlineCoverage": {
+    "analysis": "Plain/fenced/embedded JSON accepted; schema, array bounds and 0-100 score still enforced; compliant 'no full text' disclaimers accepted; fabricated full-text claims rejected.",
+    "clusters": "Missing/duplicate/cross-member IDs rejected; stale after re-analysis or edits; dismissed papers excluded; sandbox overflow merges into a mixed topic instead of dropping papers.",
+    "trash": "Dismiss/restore/delete-forever/empty-trash return a full workbench snapshot with revision; confirmed=true required for permanent deletion; tombstones block resurrection."
+  },
+  "privacy": "No email address, password, token, accountsYaml, raw mail body, Gmail UID or Supabase secret is included in this log."
+}

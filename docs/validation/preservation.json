@@ -1,0 +1,45 @@
+{
+  "schema": "dsh-lab-scholar-collab.preservation.v2",
+  "checkedAt": "2026-12-04T03:30:17.373Z",
+  "baselineCapturedAt": "2026-12-03T13:26:19.842Z",
+  "coverage": "File contents are compared immediately before and after this validation round. Historical external changes are separately retained and are not reverted or reported as task edits.",
+  "results": [
+    {
+      "plugin": "dsh-email",
+      "unchanged": false,
+      "baselinePresent": true,
+      "currentlyPresent": true,
+      "changedSinceBaseline": true,
+      "historicalChangedBeforeBaseline": true,
+      "historicalReferenceCapturedAt": "2026-12-03T18:29:18+08:00",
+      "historicalManifestSha256": "9709cee5d771a9c5a01f7df74e1831d321926c489eb7136491021895e0273c3c",
+      "expectedManifestSha256": "d008f644c4c4fca26f0dd7059e49c5bf89618b310a99dc71a2f5524436dfeace",
+      "actualManifestSha256": "3aef61fe2ccd23ab667a6d300de1b13b6fb529a4059ead998f5d55a8d5cf377c",
+      "expectedFileCount": 395,
+      "actualFileCount": 395,
+      "gitExitCode": 0,
+      "gitStatus": " M .gitignore\n M CHANGELOG.md\n M README.md\n M cordis.patch.yml\n M lib/agentmail.js\n M lib/approval.js\n M lib/autodiscover.js\n M lib/client.js\n M lib/config.d.ts\n M lib/config.js\n M lib/contacts.js\n M lib/credential-redaction.js\n M lib/draft-store.js\n M lib/draft-web.js\n M lib/google-oauth.js\n M lib/host-config.js\n M lib/imap-folders.js\n M lib/imap-trash.js\n M lib/index.d.ts\n M lib/index.js\n M lib/legacy-settings.js\n M lib/mail-client.js\n M lib/mail-consumers.js\n M lib/mail-html.js\n M lib/mail-service.js\n M lib/mail-task-native.js\n M lib/mail-task-rules.js\n M lib/mail-task-store.js\n M lib/mail-tasks.js\n M lib/mail-tls.js\n M lib/mailbox-web.js\n M lib/oauth2-storage.js\n M lib/oauth2.js\n M lib/outgoing-body.js\n M lib/parse.js\n M lib/pop3-wire.js\n M lib/pop3.js\n M lib/proxy.js\n M lib/public-address.js\n M lib/public-dns.js\n M lib/public-download.js\n M lib/recipient-policy.js\n M lib/reply-locale.js\n M lib/rich-body.js\n M lib/runtime.js\n M lib/schedule-tool.js\n M lib/scheduled-time.js\n M lib/settings-secrets.js\n M lib/settings.js\n M lib/tool-contract.js\n M lib/tools.js\n M lib/types.js\n M lib/web.js\n M package.json\n M pnpm-lock.yaml\n M scripts/build-client.mjs\n D scripts/build-updates.mjs\n M src/config.ts\n M src/contacts.ts\n M src/draft-store.ts\n M src/host-config.ts\n M src/index.ts\n M src/mail-consumers.ts\n M src/mail-task-store.ts\n M templates/client.js\n M test/mail-tasks.test.mjs\n M test/theme-motion-adaptation.test.mjs\n?? HANDOVER.md\n?? INSTALL_WINDOWS.md\n?? THIRD_PARTY_NOTICES.txt\n?? assets/scholar-icon.svg\n?? docs/SCHOLAR-ARCHITECTURE.md\n?? docs/SCHOLAR-DETAIL.md\n?? docs/SCHOLAR-INCREMENTAL.md\n?? docs/validation-2026-12-01-scholar-incremental.md\n?? followed_authors.json\n?? lib/scholar/\n?? locale/\n?? samples/\n?? scripts/build-runtime.mjs\n?? scripts/dry-run-scholar-alerts.mjs\n?? scripts/import-scholar-translations.py\n?? scripts/prepare-offline-release.mjs\n?? scripts/preview-scholar-html.py\n?? scripts/report-scholar-monthly.py\n?? scripts/scholar-tracker-service.mjs\n?? scripts/scholar-tracker.mjs\n?? scripts/scholar_html_report.py\n?? scripts/smoke-scholar-tracker.sh\n?? src/scholar/\n?? templates/panels/scholar.css\n?? templates/panels/scholar.js\n?? test/fixtures/scholar-smoke/\n?? test/scholar-agent.test.mjs\n?? test/scholar-application.test.mjs\n?? test/scholar-backfill.test.mjs\n?? test/scholar-client-recovery.test.mjs\n?? test/scholar-client.test.mjs\n?? test/scholar-discovery.test.mjs\n?? test/scholar-email.test.mjs\n?? test/scholar-filter.test.mjs\n?? test/scholar-metadata.test.mjs\n?? test/scholar-race.test.mjs\n?? test/scholar-store.test.mjs\n?? test/scholar-tool.test.mjs\n?? test/scholar-tracker.test.mjs\n?? test/scholar-trash-note.test.mjs\n?? test/scholar-trash-ui.test.mjs\n?? test/scholar-web.test.mjs\n?? test/scholar_html_report_test.py\n?? test/windows-compat.test.mjs\n",
+      "historicalPresent": true,
+      "note": "基线之后出现变化；必须人工核对，不能自动重建、删除或覆盖旧插件。"
+    },
+    {
+      "plugin": "labradar",
+      "unchanged": true,
+      "baselinePresent": false,
+      "currentlyPresent": false,
+      "changedSinceBaseline": false,
+      "historicalChangedBeforeBaseline": true,
+      "historicalReferenceCapturedAt": "2026-12-03T18:29:18+08:00",
+      "historicalManifestSha256": "d372700cb6dbb593b50d865ff04589043253ecd75760033ab191f2709c71c5fd",
+      "expectedManifestSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "actualManifestSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "expectedFileCount": 0,
+      "actualFileCount": 0,
+      "gitExitCode": 128,
+      "gitStatus": "fatal: cannot change to '/Users/taosiqin/Desktop/Agentic Science Challenge/labradar': No such file or directory",
+      "historicalPresent": true,
+      "note": "自建校验基线时至今，文件清单与 SHA-256 相同；此前的外部并发改动仍记录，不回滚、不掩盖。"
+    }
+  ],
+  "passed": false
+}

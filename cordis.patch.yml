@@ -1,0 +1,11 @@
+# 独立工作台；不插入、覆盖或配置 dsh-email / labradar。
+# 默认 sandbox，首次启用即可离线验收。连接真实团队前在本插件设置中保存 Supabase 配置。
+- insert:
+    - id: tool-lab-scholar-collab
+      name: dsh-lab-scholar-collab
+      config:
+        mode: sandbox
+        labSpaceId: sandbox-lab
+        pollSeconds: 30
+        realtime: false
+        clusterRefreshOnShare: true

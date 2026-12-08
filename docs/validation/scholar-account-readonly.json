@@ -1,0 +1,44 @@
+{
+  "schema": "dsh-lab-scholar-collab.scholar-readonly-probe.v1",
+  "account": "account1",
+  "transport": "dsh-email EmailRuntime/EmailService settings + read(markRead:false)",
+  "checkedAt": "2026-12-03T13:23:30.150Z",
+  "ok": true,
+  "candidateCount": 3,
+  "bodyReadCount": 2,
+  "parsedPaperCount": 2,
+  "unreadStatePreserved": true,
+  "noAgentInvoked": true,
+  "noLibraryWrites": true,
+  "noSupabaseWrites": true,
+  "settings": {
+    "namespace": "tool-email",
+    "accountsYamlPresent": true,
+    "hostConfigMergedWithSettingsProjection": true
+  },
+  "messages": [
+    {
+      "subject": "Roland Beckmann的文章新增了 2 次引用",
+      "reason": "accepted",
+      "bodyRead": true,
+      "paperCount": 2,
+      "discardedCount": 0
+    },
+    {
+      "subject": "Simon Bekker-Jensen - 新的相关研究工作",
+      "reason": "recommended-or-related",
+      "bodyRead": false,
+      "paperCount": 0
+    },
+    {
+      "subject": "Rachel Green的文章新增了 3 次引用",
+      "reason": "keyword-or-unfollowed-target",
+      "bodyRead": true,
+      "paperCount": 0,
+      "discardedCount": 0,
+      "discoveredAuthor": "Rachel Green",
+      "authorDiscoveryPersistedByProbe": false
+    }
+  ],
+  "privacy": "No email address, password, token, accountsYaml value, UID, raw mail body, metadata-enrichment request or Agent session is included in this log. Only Scholar subjects and parser outcomes are retained."
+}
